@@ -1,0 +1,4 @@
+/.venv
+/jars
+/logs
+/dags/data

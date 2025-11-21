@@ -1,0 +1,10 @@
+pyspark
+pandas
+requests
+kafka-python
+mysql-connector-python
+python-dotenv
+apache-airflow
+great-expectations
+sodapy
+websocket

@@ -1,0 +1,37 @@
+{
+  "name": "ICFES-PIB Dark Theme",
+  "dataColors": [
+    "#003A70",
+    "#F2C100",
+    "#4CAF50",
+    "#0074C1",
+    "#1F78B4",
+    "#33A02C",
+    "#B2DF8A"
+  ],
+  "background": "#0D0D0D",
+  "foreground": "#E0E0E0",
+  "tableAccent": "#F2C100",
+
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{
+          "color": "#0D0D0D",
+          "transparency": 0
+        }],
+        "outline": [{
+          "color": "#1F1F1F"
+        }],
+        "color": [{
+          "color": "#E0E0E0"
+        }],
+        "titleText": [{
+          "color": "#E0E0E0",
+          "fontSize": 14,
+          "fontFamily": "Segoe UI Semibold"
+        }]
+      }
+    }
+  }
+}
